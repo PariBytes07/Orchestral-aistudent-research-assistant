@@ -4,7 +4,7 @@ This project is a simple multi-agent research assistant inspired by the ideas in
 
 ## Project Goal
 
-The goal of this system is to help a student or researcher:
+The goal of this system is to help:
 - search a small local knowledge base of research notes,
 - retrieve relevant passages,
 - summarize the findings,
@@ -81,7 +81,7 @@ The system will:
 - generate a final report,
 - save a reproducible log in `run_log.json`.
 
-## Why This Project Matches the Paper
+## This Project Matches the Paper as
 
 This codebase reflects several key ideas discussed in the paper:
 - **subagents**: retrieval, summary, and report agents are separated by role
@@ -92,7 +92,6 @@ This codebase reflects several key ideas discussed in the paper:
 
 ## Limitations
 
-This is a small educational project, so:
 - it uses a local text file instead of a real web/API search system
 - summarization is rule-based instead of using a real LLM
 - token cost is estimated, not exact
