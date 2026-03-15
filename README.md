@@ -97,15 +97,6 @@ This is a small educational project, so:
 - summarization is rule-based instead of using a real LLM
 - token cost is estimated, not exact
 
-These simplifications make the project easy to understand and run for a class assignment.
-
-## Suggested Screenshots for Submission
-
-Include these in your GitHub repo or assignment submission:
-1. terminal output after running `python main.py`
-2. generated final report in terminal
-3. contents of `run_log.json`
-
 ## Author
 
-Your Name Here
+Parineeta Puja Saha
