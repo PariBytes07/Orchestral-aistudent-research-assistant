@@ -13,7 +13,7 @@ def simple_token_estimate(text: str) -> int:
     return len(text.split())
 
 
-def load_knowledge_base(filepath: str) -> list[str]:
+def load_knowledge_base(filepath) -> list[str]:
     """
     Load paragraphs from a text file and return them as a list.
     Blank lines separate entries.
