@@ -1,10 +1,12 @@
+from pathlib import Path
 from agents import RetrievalAgent, SummarizerAgent, ReportAgent, CoordinatorAgent
 from tools import load_knowledge_base, save_run_log
 
 
 def main():
-    kb_path = "sample_knowledge_base.txt"
-    log_path = "run_log.json"
+    project_dir = Path(__file__).resolve().parent
+    kb_path = project_dir / "sample_knowledge_base.txt"
+    log_path = project_dir / "run_log.json"
 
     knowledge_base = load_knowledge_base(kb_path)
 
