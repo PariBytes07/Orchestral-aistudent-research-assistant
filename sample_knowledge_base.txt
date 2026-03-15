@@ -1,0 +1,19 @@
+Multi-agent AI systems divide work among specialized agents. One agent may retrieve information, another may summarize it, and another may generate a final answer.
+
+Agent orchestration is important because it allows each agent to focus on a narrow role while a coordinator manages the larger task.
+
+Provider-agnostic design means the same agent framework can work with different language model providers. This reduces vendor lock-in and improves flexibility.
+
+Tool calling allows agents to use external capabilities such as file reading, search, APIs, and calculators. This makes them more useful than a plain chatbot.
+
+Hooks can be used before and after tool execution. Pre-execution hooks can block unsafe actions, while post-execution hooks can clean or summarize outputs.
+
+Cost tracking is useful in AI systems because developers need to understand token use, execution behavior, and total system expense.
+
+Reproducibility is important because agent workflows should be debuggable and repeatable. Logging inputs, outputs, and steps helps with evaluation.
+
+Students can use AI research assistants to collect notes from papers, summarize findings, compare methods, and draft short reports.
+
+A retrieval agent can search a document set for relevant material. A summarizer agent can condense the results into key ideas. A report agent can turn the summary into readable prose.
+
+Subagents are valuable because they make a larger AI system more modular, interpretable, and maintainable.
